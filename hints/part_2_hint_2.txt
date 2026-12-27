@@ -1,0 +1,1 @@
+Each date has two numbers before the year. For each shop, find the lowest and the highest value of both numbers. The file count.sql shows MIN and MAX. What is the highest number that a month can have?

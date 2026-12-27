@@ -1,0 +1,1 @@
+Put two things beside each other: the text of the date in the file, and the day in the table. They belong to the same order.

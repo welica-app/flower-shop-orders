@@ -1,0 +1,1 @@
+Put the rows of the same shop and the same day beside each other in the file of April. Then look for the same shop in the file of March. What is there now that was not there before?

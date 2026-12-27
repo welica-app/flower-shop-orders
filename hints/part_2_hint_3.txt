@@ -1,0 +1,1 @@
+The number that goes up to 31 is the day. Write an if for the shops that put the month first, as the train tickets show, and leave the old line for the others. For a shop without a paper book, use order_id: the numbers go up at each till, so the days must go up too.

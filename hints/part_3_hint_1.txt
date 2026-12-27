@@ -1,0 +1,1 @@
+The table stopped has a column for the shop and a column for the till. Count the stopped rows with both.

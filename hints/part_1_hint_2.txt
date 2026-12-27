@@ -1,0 +1,1 @@
+Read the line in load.py sign by sign. Under each sign, write the number that it takes from the text of your order. Then ask what Imani has agreed about every order in this file.

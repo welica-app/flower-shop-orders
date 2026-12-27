@@ -1,0 +1,1 @@
+Some shops write the month before the day. After the 12th, the program cannot read such a date, so it stops the row. Before that, it reads a wrong day. To count those rows, ask for every order outside March: WHERE substr(day, 1, 7) <> '2026-03'. Then group them by shop.

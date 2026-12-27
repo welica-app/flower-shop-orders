@@ -1,0 +1,1 @@
+The guard is one line: the day is not before the first day, and not after the last day. For the dates, take one shop and look at all its rows in the month, from the top of the file to the bottom.
